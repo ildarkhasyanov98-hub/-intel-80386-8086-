@@ -1,0 +1,29 @@
+name: asm_docs_viewer
+description: "Viewer for Assembler Documentation"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Добавляем WebView для отображения HTML
+  webview_flutter: ^4.8.0 
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ВАЖНО: Указываем путь к вашему HTML файлу
+  assets:
+    - assets/Assembler_osnowy.html
+    # Если у вас есть картинки внутри HTML, добавьте папку с ними тоже, например:
+    # - assets/images/
